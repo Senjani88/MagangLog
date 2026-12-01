@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="100dp"
+    android:viewportWidth="400"
+    android:viewportHeight="100">
+
+    <!-- Secondary Soft Wave (Lighter translucent cyan/blue wave behind) -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M0,35 C80,10 160,55 240,30 C310,10 360,40 400,25 L400,100 L0,100 Z" />
+
+    <!-- Tertiary Accent Wave Layer -->
+    <path
+        android:fillColor="#4D64B5F6"
+        android:pathData="M0,50 C90,25 180,65 270,40 C340,20 380,50 400,35 L400,100 L0,100 Z" />
+
+    <!-- Primary Crisp Front Water Wave (Transitions seamlessly into canvas background) -->
+    <path
+        android:fillColor="#F4F8FD"
+        android:pathData="M0,60 C70,38 140,75 220,52 C290,32 350,65 400,48 L400,100 L0,100 Z" />
+
+</vector>

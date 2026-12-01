@@ -1,0 +1,176 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/screen_bg">
+
+    <!-- Header Biru MagangLog -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_dashboard_header"
+        android:orientation="vertical"
+        android:paddingTop="24dp"
+        android:paddingBottom="24dp"
+        android:paddingHorizontal="20dp">
+
+        <TextView
+            android:id="@+id/tvKembaliNotifikasi"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:gravity="center_vertical"
+            android:text="← Kembali"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:fontFamily="sans-serif-rounded"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true"
+            android:paddingEnd="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_dashboard_notification"
+                android:gravity="center">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_bell_vector"
+                    app:tint="@color/white"
+                    android:contentDescription="Notifikasi" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="14dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Riwayat Notifikasi"
+                    android:textColor="@color/white"
+                    android:textSize="22sp"
+                    android:fontFamily="sans-serif-rounded"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Pemberitahuan aktivitas magang Anda"
+                    android:textColor="#E1F5FE"
+                    android:fontFamily="sans-serif-rounded"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Ringkasan & Aksi Tandai Semua Dibaca -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="18dp"
+        android:paddingBottom="10dp">
+
+        <TextView
+            android:id="@+id/tvRingkasanNotifikasi"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="0 notifikasi"
+            android:textColor="@color/text_navy"
+            android:textSize="13sp"
+            android:fontFamily="sans-serif-rounded"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvTandaiSemuaDibaca"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tandai semua dibaca"
+            android:textColor="@color/primary_blue"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-rounded"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true"
+            android:paddingVertical="4dp"
+            android:paddingStart="8dp"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <!-- Tampilan Kosong -->
+    <LinearLayout
+        android:id="@+id/layoutNotifikasiKosong"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="68dp"
+            android:layout_height="68dp"
+            android:background="@drawable/bg_stat_icon_blue"
+            android:gravity="center">
+
+            <ImageView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_bell_vector"
+                app:tint="@color/primary_blue"
+                android:contentDescription="Belum ada notifikasi" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Belum Ada Notifikasi"
+            android:textColor="@color/text_navy"
+            android:textSize="16sp"
+            android:fontFamily="sans-serif-rounded"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:text="Notifikasi dari penyimpanan jurnal atau aktivitas MagangLog akan muncul di sini."
+            android:textColor="@color/text_subtle"
+            android:fontFamily="sans-serif-rounded"
+            android:textSize="13sp"
+            android:lineSpacingExtra="3dp" />
+    </LinearLayout>
+
+    <!-- Daftar Notifikasi -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvRiwayatNotifikasi"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="4dp"
+        android:paddingBottom="20dp"
+        android:clipToPadding="false" />
+
+</LinearLayout>

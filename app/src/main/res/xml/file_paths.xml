@@ -1,0 +1,12 @@
+
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <files-path
+        name="foto_jurnal"
+        path="foto_jurnal/" />
+
+    <files-path
+        name="foto_profil"
+        path="foto_profil/" />
+
+</paths>

@@ -1,0 +1,88 @@
+<resources>
+    <!-- Brand Primary (Vibrant Blue from reference) -->
+    <color name="primary_blue">#1976D2</color>
+    <color name="primary_blue_dark">#0D47A1</color>
+    <color name="primary_blue_light">#42A5F5</color>
+    <color name="header_gradient_start">#1976D2</color>
+    <color name="header_gradient_end">#2196F3</color>
+
+    <!-- Canvas & Card Backgrounds -->
+    <color name="screen_bg">#F4F8FD</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_navy">#102A45</color>
+    <color name="text_subtle">#627D98</color>
+    <color name="text_muted">#9FB3C8</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- 3 Stat Cards Pastels (from screenshot) -->
+    <!-- Card 1: Total Jurnal (Pastel Blue) -->
+    <color name="stat_blue_bg">#E8F4FD</color>
+    <color name="stat_blue_icon_bg">#D0E8FB</color>
+    <color name="stat_blue_accent">#1E88E5</color>
+
+    <!-- Card 2: Hari Ini (Pastel Green) -->
+    <color name="stat_green_bg">#EAFBF1</color>
+    <color name="stat_green_icon_bg">#D1F7DE</color>
+    <color name="stat_green_accent">#10B981</color>
+
+    <!-- Card 3: Minggu (Pastel Yellow / Cream) -->
+    <color name="stat_orange_bg">#FEF8E7</color>
+    <color name="stat_orange_icon_bg">#FDF0CA</color>
+    <color name="stat_orange_accent">#F59E0B</color>
+
+    <!-- Card Backgrounds & Borders -->
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_border">#EBF2FA</color>
+    <color name="divider_color">#F0F4F8</color>
+
+    <!-- Banner Motivation Pastel Blue -->
+    <color name="motivation_bg">#DDF0FF</color>
+    <color name="motivation_text">#0C4A7E</color>
+
+    <!-- Navigation Tint -->
+    <color name="nav_selected">#1976D2</color>
+    <color name="nav_unselected">#829AB1</color>
+
+    <!-- Aliases for existing layout / code compatibility -->
+    <color name="royal_blue">#1976D2</color>
+    <color name="soft_blue">#42A5F5</color>
+    <color name="lavender">#E8F4FD</color>
+    <color name="light_background">#F4F8FD</color>
+    <color name="dark_navy">#102A45</color>
+    <color name="text_secondary">#627D98</color>
+    <color name="text_tertiary">#9FB3C8</color>
+    <color name="text_primary">#102A45</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="border_light">#EBF2FA</color>
+    <color name="border_input">#D9E2EC</color>
+    <color name="divider">#F0F4F8</color>
+    <color name="success_green">#10B981</color>
+    <color name="success_green_bg">#EAFBF1</color>
+    <color name="error_red">#EF4444</color>
+    <color name="error_red_bg">#FEECEB</color>
+    <color name="warning_amber">#F59E0B</color>
+    <color name="warning_amber_bg">#FEF8E7</color>
+    <color name="ink_primary">#102A45</color>
+    <color name="ink_secondary">#627D98</color>
+    <color name="ink_tertiary">#9FB3C8</color>
+    <color name="ink_inverse">#FFFFFF</color>
+    <color name="hairline">#EBF2FA</color>
+    <color name="hairline_subtle">#F0F4F8</color>
+    <color name="hairline_focus">#1976D2</color>
+    <color name="bg_canvas">#F4F8FD</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_subtle">#F0F4F8</color>
+    <color name="bg_active">#E8F4FD</color>
+    <color name="brand_primary">#1976D2</color>
+    <color name="brand_accent">#1976D2</color>
+    <color name="brand_accent_soft">#E8F4FD</color>
+    <color name="brand_accent_border">#D0E8FB</color>
+    <color name="status_green_ink">#10B981</color>
+    <color name="status_green_border">#D1F7DE</color>
+    <color name="status_amber_ink">#F59E0B</color>
+    <color name="status_amber_border">#FDF0CA</color>
+    <color name="status_red_ink">#EF4444</color>
+    <color name="status_red_border">#FEECEB</color>
+</resources>

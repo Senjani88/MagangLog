@@ -1,0 +1,201 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_bg"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- HEADER GRADIENT -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:background="@drawable/bg_login_header"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="20dp"
+            android:paddingBottom="40dp">
+
+            <ImageView
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/logo_maganglog"
+                android:contentDescription="Logo MagangLog" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Buat Akun MagangLog"
+                android:textColor="@color/white"
+                android:textSize="22sp"
+                android:fontFamily="sans-serif-rounded"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Mulai perjalanan logbook magangmu bersama kami"
+                android:textColor="#E3F2FD"
+                android:fontFamily="sans-serif-rounded"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+        <!-- FLOATING REGISTER CARD -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginTop="-36dp"
+            android:layout_marginBottom="40dp"
+            app:cardBackgroundColor="@color/white"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="6dp"
+            app:strokeWidth="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="22dp"
+                android:paddingTop="26dp"
+                android:paddingBottom="30dp">
+
+                <EditText
+                    android:id="@+id/etNama"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:background="@drawable/bg_input_selector"
+                    android:hint="Nama Lengkap"
+                    android:paddingHorizontal="16dp"
+                    android:textSize="14sp"
+                    android:fontFamily="sans-serif-rounded"
+                    android:textColor="@color/text_navy"
+                    android:textColorHint="#9FB3C8"/>
+
+                <EditText
+                    android:id="@+id/etNim"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_input_selector"
+                    android:hint="Nomor Induk Mahasiswa (NIM)"
+                    android:inputType="number"
+                    android:paddingHorizontal="16dp"
+                    android:textSize="14sp"
+                    android:fontFamily="sans-serif-rounded"
+                    android:textColor="@color/text_navy"
+                    android:textColorHint="#9FB3C8"/>
+
+                <EditText
+                    android:id="@+id/etProdi"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_input_selector"
+                    android:hint="Program Studi"
+                    android:paddingHorizontal="16dp"
+                    android:textSize="14sp"
+                    android:fontFamily="sans-serif-rounded"
+                    android:textColor="@color/text_navy"
+                    android:textColorHint="#9FB3C8"/>
+
+                <EditText
+                    android:id="@+id/etInstansi"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_input_selector"
+                    android:hint="Instansi Tempat Magang"
+                    android:paddingHorizontal="16dp"
+                    android:textSize="14sp"
+                    android:fontFamily="sans-serif-rounded"
+                    android:textColor="@color/text_navy"
+                    android:textColorHint="#9FB3C8"/>
+
+                <EditText
+                    android:id="@+id/etEmailRegister"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_input_selector"
+                    android:hint="Alamat Email"
+                    android:inputType="textEmailAddress"
+                    android:paddingHorizontal="16dp"
+                    android:textSize="14sp"
+                    android:fontFamily="sans-serif-rounded"
+                    android:textColor="@color/text_navy"
+                    android:textColorHint="#9FB3C8"/>
+
+                <EditText
+                    android:id="@+id/etPasswordRegister"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_input_selector"
+                    android:hint="Kata Sandi"
+                    android:inputType="textPassword"
+                    android:paddingHorizontal="16dp"
+                    android:textSize="14sp"
+                    android:fontFamily="sans-serif-rounded"
+                    android:textColor="@color/text_navy"
+                    android:textColorHint="#9FB3C8"/>
+
+                <EditText
+                    android:id="@+id/etKonfirmasiPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_input_selector"
+                    android:hint="Konfirmasi Kata Sandi"
+                    android:inputType="textPassword"
+                    android:paddingHorizontal="16dp"
+                    android:textSize="14sp"
+                    android:fontFamily="sans-serif-rounded"
+                    android:textColor="@color/text_navy"
+                    android:textColorHint="#9FB3C8"/>
+
+                <TextView
+                    android:id="@+id/btnDaftar"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="22dp"
+                    android:background="@drawable/bg_button_login"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:text="Daftar Sekarang"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    android:fontFamily="sans-serif-rounded"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/tvLogin"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:gravity="center"
+                    android:text="Sudah punya akun? Masuk di sini"
+                    android:textColor="@color/primary_blue"
+                    android:textSize="14sp"
+                    android:fontFamily="sans-serif-rounded"
+                    android:textStyle="bold"
+                    android:clickable="true"
+                    android:focusable="true"/>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,29 @@
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navHome"
+        android:icon="@drawable/ic_dashboard_monitor"
+        android:title="Beranda" />
+
+    <item
+        android:id="@+id/navJurnal"
+        android:icon="@drawable/ic_dashboard_book"
+        android:title="Jurnal" />
+
+    <item
+        android:id="@+id/navTambah"
+        android:icon="@android:drawable/ic_input_add"
+        android:title="Tambah" />
+
+    <item
+        android:id="@+id/navLaporan"
+        android:icon="@drawable/ic_dashboard_check"
+        android:title="Laporan" />
+
+    <item
+        android:id="@+id/navProfil"
+        android:icon="@drawable/ic_default_profile"
+        android:title="Profil" />
+
+</menu>

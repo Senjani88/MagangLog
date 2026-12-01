@@ -1,0 +1,24 @@
+<resources>
+    <style name="Base.Theme.MagangLog" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#0288D1</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#03A9F4</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#0B2545</item>
+        <item name="android:colorBackground">#F4F8FD</item>
+        <item name="android:statusBarColor">#0277BD</item>
+        <item name="android:windowBackground">@color/screen_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        <!-- Modern Rounded / Geometric Typography Stack -->
+        <item name="android:fontFamily">sans-serif-rounded</item>
+    </style>
+    <style name="Theme.MagangLog" parent="Base.Theme.MagangLog" />
+
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/royal_blue</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_icon_inset</item>
+        <item name="postSplashScreenTheme">@style/Theme.MagangLog</item>
+    </style>
+</resources>

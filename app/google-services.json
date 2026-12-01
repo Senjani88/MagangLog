@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "974886776887",
+    "project_id": "maganglog-13952",
+    "storage_bucket": "maganglog-13952.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:974886776887:android:b1ff4ca965d4470beacfb2",
+        "android_client_info": {
+          "package_name": "com.mahasiswa.maganglog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwgN2DPsUQsTA3M3-7I6ijcs5vgP6p8wk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

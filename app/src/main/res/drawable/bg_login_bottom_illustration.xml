@@ -1,0 +1,58 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="160dp"
+    android:viewportWidth="400"
+    android:viewportHeight="160">
+
+    <!-- Soft cyan-blue wave background layer -->
+    <path
+        android:fillColor="#2642A5F5"
+        android:pathData="M0,80 C120,40 220,130 400,60 L400,160 L0,160 Z" />
+
+    <!-- Deeper blue wave layer -->
+    <path
+        android:fillColor="#331E88E5"
+        android:pathData="M0,110 C90,80 180,140 280,105 C340,85 380,120 400,95 L400,160 L0,160 Z" />
+
+    <!-- Paper airplane flight path (clean line) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#90CAF9"
+        android:strokeWidth="1.5"
+        android:pathData="M240,135 C280,120 310,80 340,70" />
+
+    <!-- Paper Airplane Vector -->
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M350,60 L385,45 L365,80 L358,68 Z" />
+    <path
+        android:fillColor="#90CAF9"
+        android:pathData="M385,45 L358,68 L370,68 Z" />
+
+    <!-- Book 1 (Bottom Book) -->
+    <path
+        android:fillColor="#64B5F6"
+        android:pathData="M20,140 h120 c4,0 8,-2 10,-5 v-15 c-2,3 -6,5 -10,5 H20 c-4,0 -8,-2 -10,-5 v15 c2,3 6,5 10,5 z" />
+    <!-- Book 1 Pages -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,125 h110 v10 H25 z" />
+
+    <!-- Book 2 (Top Book) -->
+    <path
+        android:fillColor="#42A5F5"
+        android:pathData="M35,120 h100 c4,0 8,-2 10,-5 v-14 c-2,3 -6,5 -10,5 H35 c-4,0 -8,-2 -10,-5 v14 c2,3 6,5 10,5 z" />
+    <!-- Book 2 Pages -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,106 h90 v8 H40 z" />
+
+    <!-- Plant Leaves Accent (on the left of the books) -->
+    <path
+        android:fillColor="#90CAF9"
+        android:pathData="M15,115 C10,95 25,85 28,100 C30,110 22,115 15,115 Z" />
+    <path
+        android:fillColor="#64B5F6"
+        android:pathData="M20,120 C35,105 45,115 35,128 C28,135 22,128 20,120 Z" />
+
+</vector>
