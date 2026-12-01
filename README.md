@@ -76,7 +76,7 @@ Aplikasi MagangLog dikembangkan sebagai proyek Ujian Akhir Semester (UAS) mata k
 
 ## 👩‍💻 Pengembang
 
-**Nur Fauziah**
+**Junita Rahma Senjani**
 
 Mahasiswi Teknik Informatika  
 Universitas Malikussaleh
